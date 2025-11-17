@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "649650065695",
+    "firebase_url": "https://sistemaregistro4-default-rtdb.firebaseio.com",
+    "project_id": "sistemaregistro4",
+    "storage_bucket": "sistemaregistro4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649650065695:android:8c127b123414e71c0e202a",
+        "android_client_info": {
+          "package_name": "com.tuempresa.sistemaseguridadandroid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-wJIccFJ6s4jlHND68uqwOqt8FkjZ1kE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121624"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Encabezado -->
+        <TextView
+            android:id="@+id/tvTotalAlertasFirebase"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ALERTAS Y ESTADOS EN FIREBASE (0)"
+            android:textColor="#5DADE2"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Contenedor dinámico para las entradas -->
+        <LinearLayout
+            android:id="@+id/alertasFirebaseContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <!-- Aquí se agregarán dinámicamente las entradas -->
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
